@@ -36,7 +36,7 @@ Previously co-founder and CTO of Cloud KB (2015–2022, UK energy software suppo
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| [**comonadhq/astack**](https://github.com/comonadhq/astack) | Plugin and CLI giving coding agents a full working method: planning, TDD, review, hardening, and change proofs. | `TypeScript` `MIT` | [Source](https://github.com/comonadhq/astack) |
+| [**astack**](https://github.com/vahaah/astack) | Plugin and CLI giving coding agents a full working method: planning, TDD, review, hardening, and change proofs. | `TypeScript` `MIT` | [Source](https://github.com/vahaah/astack) |
 | [**comonadhq/cocode**](https://github.com/comonadhq/cocode) | Multi-provider coding agent workspace with worktrees, orchestration, and shared context. | `TypeScript` `MIT` | [Source](https://github.com/comonadhq/cocode) |
 | [**comonadhq/stanene**](https://github.com/comonadhq/stanene) | Fast macOS Chromium browser built with Rust and gpui. | `Rust` `GPL-3.0` | [stanene.comonad.co.uk](https://stanene.comonad.co.uk) |
 | [**comonadhq/sumdoor**](https://github.com/comonadhq/sumdoor) | Agent-native personal finance: multi-currency ledger, bank sync, envelope budgets, net worth, tRPC, REST, MCP, and CLI. | `TypeScript` `AGPL-3.0` | [sumdoor.com](https://sumdoor.com) |
