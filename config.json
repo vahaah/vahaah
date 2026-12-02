@@ -1,0 +1,49 @@
+{
+  "user": "vahaah",
+  "org": "comonadhq",
+  "rssUrl": "https://vahaah.com/rss",
+  "writingLimit": 5,
+  "excludeOrgRepos": [".github", "homebrew-tap"],
+  "featuredUserRepos": ["astack", "cocode", "stanene"],
+  "featuredOrder": [
+    "astack",
+    "cocode",
+    "stanene",
+    "sumdoor",
+    "almetia",
+    "vetro"
+  ],
+  "overrides": {
+    "astack": {
+      "description": "Plugin and CLI giving coding agents a full working method: planning, TDD, review, hardening, and change proofs."
+    },
+    "cocode": {
+      "description": "Multi-provider coding agent workspace with worktrees, orchestration, and shared context."
+    },
+    "stanene": {
+      "homepage": "https://stanene.comonad.co.uk",
+      "description": "Fast macOS Chromium browser built with Rust and gpui."
+    },
+    "sumdoor": {
+      "homepage": "https://sumdoor.com",
+      "description": "Agent-native personal finance: multi-currency ledger, bank sync, envelope budgets, net worth, tRPC, REST, MCP, and CLI."
+    },
+    "almetia": {
+      "homepage": "https://almetia.com"
+    }
+  },
+  "sideProjects": [
+    {
+      "repoName": "uk-public-finances",
+      "title": "Budget",
+      "homepage": "https://budget.vahaah.com",
+      "description": "Open UK public finances dashboard auto-updated from ONS, OBR, HMRC, HM Treasury, DMO, and Bank of England."
+    },
+    {
+      "repoName": "energy-dashboard",
+      "title": "Grid",
+      "homepage": "https://grid.vahaah.com",
+      "description": "Public dashboard of Great Britain's electricity system, generation mix, and energy prices."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "vahaah-github-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-profile.mjs",
+    "sync:check": "node scripts/sync-profile.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
