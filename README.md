@@ -41,7 +41,7 @@ Previously co-founder and CTO of Cloud KB (2015–2022, UK energy software suppo
 | [**comonadhq/stanene**](https://github.com/comonadhq/stanene) | Fast macOS Chromium browser built with Rust and gpui. | `Rust` `GPL-3.0` | [stanene.comonad.co.uk](https://stanene.comonad.co.uk) |
 | [**comonadhq/sumdoor**](https://github.com/comonadhq/sumdoor) | Agent-native personal finance: multi-currency ledger, bank sync, envelope budgets, net worth, tRPC, REST, MCP, and CLI. | `TypeScript` `AGPL-3.0` | [sumdoor.com](https://sumdoor.com) |
 | [**comonadhq/almetia**](https://github.com/comonadhq/almetia) | Read deliberately. Keep what lasts. Personal reading inbox, highlight recall, and Evergreen Second Brain. | `TypeScript` `AGPL-3.0` | [almetia.com](https://almetia.com) |
-| [**comonadhq/vetro**](https://github.com/comonadhq/vetro) | Open-source, end-to-end encrypted remote control for macOS over LAN, Tailscale, and Cloudflare Tunnel | `Swift` `MIT` | [Source](https://github.com/comonadhq/vetro) |
+| [**comonadhq/vetro**](https://github.com/comonadhq/vetro) | Open-source, end-to-end encrypted remote control for macOS over LAN, Tailscale, and Cloudflare Tunnel | `Swift` `MIT` | [vetro-website-sigma.vercel.app](https://vetro-website-sigma.vercel.app) |
 | [**comonadhq/nech**](https://github.com/comonadhq/nech) | Provider-independent communication network for AI agents, services, and humans. | `TypeScript` `AGPL-3.0` | [nech.ai](https://nech.ai) |
 
 ### Independent Data Projects
