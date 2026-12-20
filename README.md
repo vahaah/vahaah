@@ -61,11 +61,11 @@ Personal side projects built from UK public data, separate from Comonad.
 
 | Date | Essay |
 | :--- | :--- |
+| `2026-12` | [Software companies that don't use AI will drown in security problems](https://vahaah.com/software-companies-without-ai-drown-in-security-problems/) |
 | `2026-11` | [Who is still in the loop?](https://vahaah.com/from-prompts-to-an-autonomous-workforce/) |
 | `2026-11` | [Nine women, one month](https://vahaah.com/nine-women-one-month/) |
 | `2026-10` | [Building Budget: UK public finances from open data](https://vahaah.com/building-budget/) |
 | `2026-10` | [You probably don't need another agent harness](https://vahaah.com/dont-need-another-agent-harness/) |
-| `2026-10` | [astack: how I work with AI coding agents](https://vahaah.com/astack/) |
 
 <!-- SYNC:WRITING:END -->
 
